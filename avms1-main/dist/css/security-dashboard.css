@@ -1,0 +1,88 @@
+/* Custom CSS for Security Dashboard */
+
+/* Header Styling */
+.content-header h1 {
+    font-size: 24px;
+    color: #0073b7; /* Blue shade for security */
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Box Styling */
+.box {
+    border-radius: 5px;
+    border: 1px solid #d2d6de;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    background-color: #ffffff;
+}
+
+.box h3 {
+    font-size: 20px;
+    font-weight: bold;
+    color: #3c8dbc; /* Matches the skin-blue theme */
+    margin-bottom: 15px;
+}
+
+.box ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.box ul li {
+    padding: 10px 0;
+    border-bottom: 1px solid #f4f4f4;
+}
+
+.box ul li:last-child {
+    border-bottom: none;
+}
+
+.box ul li a {
+    color: #0073b7; /* Security panel link color */
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.box ul li a:hover {
+    color: #005b9f; /* Darker blue for hover */
+    text-decoration: underline;
+}
+
+/* Sidebar Active Link Styling */
+.sidebar-menu .active {
+    background-color: #0073b7 !important;
+    color: #ffffff !important;
+}
+
+/* Button Styling */
+.btn {
+    border-radius: 3px;
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* General Typography */
+body {
+    font-family: 'Source Sans Pro', sans-serif;
+    background-color: #ecf0f5;
+}
+
+.wrapper {
+    background-color: #ecf0f5;
+}
+
+/* Adjust for smaller screens */
+@media (max-width: 768px) {
+    .content-header h1 {
+        font-size: 18px;
+    }
+
+    .box ul li {
+        font-size: 14px;
+    }
+}
